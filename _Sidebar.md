@@ -4,3 +4,4 @@
 * [How it works](#how-it-works)
 * [How to build](#how-to-build)
 * Code documentation
+* [Inventory specifications](inventory-specifications)
